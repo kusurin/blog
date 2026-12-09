@@ -26,16 +26,16 @@
   <title>踩坑日记[2026] | kusurin.blog</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-  <meta name="description" content="杂项 [2025-09]莱卡thunder显微镜载玻片平面和焦平面不一致 有时候发现切片上下不在一个焦平面，有时候又好了。 后来发现是放载玻片的架子和底座装配时需要需要装好一个如图的卡扣：">
+  <meta name="description" content="coding git ssh认证代理 以前一直用https方式配置免密，后来用ssh方式配置免密，总感觉速度很慢，后来发现代理并没有生效，原来这是个真的ssh... 所以需要在~&#x2F;.ssh&#x2F;config中配置代理： 123Host github.com    User git    ProxyCommand connect -H 127.0.0.1:xxxxx %h %p （这是http代">
 <meta property="og:type" content="article">
 <meta property="og:title" content="踩坑日记[2026]">
 <meta property="og:url" content="https://kusurin.github.io/blog/2026/09/24/its-a-trap-2026/index.html">
 <meta property="og:site_name" content="kusurin.blog">
-<meta property="og:description" content="杂项 [2025-09]莱卡thunder显微镜载玻片平面和焦平面不一致 有时候发现切片上下不在一个焦平面，有时候又好了。 后来发现是放载玻片的架子和底座装配时需要需要装好一个如图的卡扣：">
+<meta property="og:description" content="coding git ssh认证代理 以前一直用https方式配置免密，后来用ssh方式配置免密，总感觉速度很慢，后来发现代理并没有生效，原来这是个真的ssh... 所以需要在~&#x2F;.ssh&#x2F;config中配置代理： 123Host github.com    User git    ProxyCommand connect -H 127.0.0.1:xxxxx %h %p （这是http代">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://kusurin.github.io/blog/images/its-a-trap/leica1.png">
 <meta property="article:published_time" content="2026-09-24T15:34:33.000Z">
-<meta property="article:modified_time" content="2026-10-06T20:10:13.927Z">
+<meta property="article:modified_time" content="2026-12-09T12:45:31.700Z">
 <meta property="article:author" content="kusurin">
 <meta property="article:tag" content="杂谈">
 <meta property="article:tag" content="踩坑">
@@ -242,7 +242,7 @@
   
           </div>
           <div class="wordcount need-seperator meta-info">
-            91 词 
+            271 词 
           </div>
         </div>
         
@@ -254,10 +254,15 @@
           
     <div id="toc">
         <strong class="sidebar-title">目录</strong>
-        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9D%82%E9%A1%B9"><span class="toc-text">杂项</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%8E%B1%E5%8D%A1thunder%E6%98%BE%E5%BE%AE%E9%95%9C%E8%BD%BD%E7%8E%BB%E7%89%87%E5%B9%B3%E9%9D%A2%E5%92%8C%E7%84%A6%E5%B9%B3%E9%9D%A2%E4%B8%8D%E4%B8%80%E8%87%B4"><span class="toc-text">[2025-09]莱卡thunder显微镜载玻片平面和焦平面不一致</span></a></li></ol></li></ol>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#coding"><span class="toc-text">coding</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#git-ssh%E8%AE%A4%E8%AF%81%E4%BB%A3%E7%90%86"><span class="toc-text">git ssh认证代理</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9D%82%E9%A1%B9"><span class="toc-text">杂项</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%8E%B1%E5%8D%A1thunder%E6%98%BE%E5%BE%AE%E9%95%9C%E8%BD%BD%E7%8E%BB%E7%89%87%E5%B9%B3%E9%9D%A2%E5%92%8C%E7%84%A6%E5%B9%B3%E9%9D%A2%E4%B8%8D%E4%B8%80%E8%87%B4"><span class="toc-text">[2025-09]莱卡thunder显微镜载玻片平面和焦平面不一致</span></a></li></ol></li></ol>
     </div>
 
-          <h2 id="杂项">杂项</h2>
+          <h2 id="coding">coding</h2>
+<h3 id="git-ssh认证代理">git ssh认证代理</h3>
+<p>以前一直用https方式配置免密，后来用ssh方式配置免密，总感觉速度很慢，后来发现代理并没有生效，原来这是个真的ssh...</p>
+<p>所以需要在<code>~/.ssh/config</code>中配置代理： <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">Host github.com</span><br><span class="line">    User git</span><br><span class="line">    ProxyCommand connect -H 127.0.0.1:xxxxx %h %p</span><br></pre></td></tr></table></figure>
+（这是http代理的写法）</p>
+<h2 id="杂项">杂项</h2>
 <h3
 id="莱卡thunder显微镜载玻片平面和焦平面不一致">[2025-09]莱卡thunder显微镜载玻片平面和焦平面不一致</h3>
 <p>有时候发现切片上下不在一个焦平面，有时候又好了。<br />

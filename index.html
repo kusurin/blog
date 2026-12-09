@@ -433,7 +433,7 @@ mjx-container[display="true"] + br {
   
           </div>
           <div class="wordcount need-seperator meta-info">
-            91 词 
+            271 词 
           </div>
         </div>
         
@@ -444,7 +444,12 @@ mjx-container[display="true"] + br {
         
           <div class="truncate-text">
             
-              杂项
+              coding
+git ssh认证代理
+以前一直用https方式配置免密，后来用ssh方式配置免密，总感觉速度很慢，后来发现代理并没有生效，原来这是个真的ssh...
+所以需要在~/.ssh/config中配置代理： 123Host github.com    User git    ProxyCommand connect -H 127.0.0.1:xxxxx %h %p
+（这是http代理的写法）
+杂项
 [2025-09]莱卡thunder显微镜载玻片平面和焦平面不一致
 有时候发现切片上下不在一个焦平面，有时候又好了。
 后来发现是放载玻片的架子和底座装配时需要需要装好一个如图的卡扣：
